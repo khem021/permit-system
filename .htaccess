@@ -1,0 +1,16 @@
+# Served from C:/xampp/htdocs/permit-system, so the project root is reachable.
+# Send everything into public/ and keep app/, config/, database/ and storage/
+# out of reach. A production deployment should point the vhost at public/
+# instead of relying on this file.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^$ public/ [L]
+    RewriteCond %{REQUEST_URI} !^/permit-system/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+<FilesMatch "\.(sql|py|md|ini|log|csv)$">
+    Require all denied
+</FilesMatch>
+
+Options -Indexes

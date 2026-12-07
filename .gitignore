@@ -1,0 +1,23 @@
+# Generated synthetic dataset — too large for GitHub, loaded locally only
+database/seeder/out/
+
+# Python caches
+database/seeder/__pycache__/
+**/__pycache__/
+
+# Local storage that the Railway Volume (or local XAMPP) owns at runtime
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/cache/*
+!storage/cache/.gitkeep
+storage/logs/*
+!storage/logs/.gitkeep
+
+# IDE / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs anywhere
+*.log

@@ -1,0 +1,84 @@
+psic_code,description,division_code,division,section_code,section,risk_class,weight
+0311,Marine fishing,03,Fishing and aquaculture,A,"Agriculture, forestry and fishing",medium,14
+0321,Aquaculture in sea water,03,Fishing and aquaculture,A,"Agriculture, forestry and fishing",medium,10
+0146,Raising of swine/pigs,01,Crop and animal production,A,"Agriculture, forestry and fishing",high,9
+0812,Quarrying of sand and clay,08,Other mining and quarrying,B,Mining and quarrying,high,6
+1020,Processing and preserving of fish and fish products,10,Manufacture of food products,C,Manufacturing,high,12
+1061,Manufacture of grain mill products (rice/corn mill),10,Manufacture of food products,C,Manufacturing,medium,22
+1071,Manufacture of bakery products,10,Manufacture of food products,C,Manufacturing,medium,46
+1079,Manufacture of other food products,10,Manufacture of food products,C,Manufacturing,medium,18
+1104,Manufacture of soft drinks and bottled water,11,Manufacture of beverages,C,Manufacturing,medium,11
+1410,Manufacture of wearing apparel except fur apparel,14,Manufacture of wearing apparel,C,Manufacturing,low,16
+1610,Sawmilling and planing of wood,16,Manufacture of wood and wood products,C,Manufacturing,high,8
+1811,Printing,18,Printing and reproduction of recorded media,C,Manufacturing,low,21
+2220,Manufacture of plastics products,22,Manufacture of rubber and plastics products,C,Manufacturing,medium,7
+2395,Manufacture of articles of concrete cement and plaster,23,Manufacture of other non-metallic mineral products,C,Manufacturing,medium,13
+2511,Manufacture of structural metal products,25,Manufacture of fabricated metal products,C,Manufacturing,medium,15
+3311,Repair of fabricated metal products,33,Repair and installation of machinery and equipment,C,Manufacturing,low,12
+3811,Collection of non-hazardous waste,38,Waste collection treatment and disposal,E,"Water supply, sewerage, waste management and remediation activities",high,4
+4100,Construction of buildings,41,Construction of buildings,F,Construction,medium,26
+4290,Construction of other civil engineering projects,42,Civil engineering,F,Construction,medium,9
+4321,Electrical installation,43,Specialized construction activities,F,Construction,medium,17
+4330,Building completion and finishing,43,Specialized construction activities,F,Construction,low,14
+4510,Sale of motor vehicles,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,low,10
+4520,Maintenance and repair of motor vehicles,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,medium,34
+4530,Sale of motor vehicle parts and accessories,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,low,28
+4540,Sale maintenance and repair of motorcycles and related parts,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,low,38
+4620,Wholesale of agricultural raw materials and live animals,46,Wholesale trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,medium,24
+4630,Wholesale of food beverages and tobacco,46,Wholesale trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,medium,31
+4653,Wholesale of agricultural machinery equipment and supplies,46,Wholesale trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,low,8
+4663,Wholesale of construction materials hardware and plumbing supplies,46,Wholesale trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,medium,33
+4690,Non-specialized wholesale trade,46,Wholesale trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,low,19
+4711,"Retail sale in non-specialized stores with food, beverages or tobacco predominating",47,Retail trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,low,420
+4719,Other retail sale in non-specialized stores,47,Retail trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,low,95
+4721,Retail sale of food in specialized stores,47,Retail trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,medium,88
+4730,Retail sale of automotive fuel in specialized stores,47,Retail trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,high,26
+4741,Retail sale of computers peripheral units software and telecom equipment,47,Retail trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,low,42
+4751,Retail sale of textiles in specialized stores,47,Retail trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,low,29
+4759,Retail sale of furniture and household articles in specialized stores,47,Retail trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,low,31
+4771,Retail sale of clothing footwear and leather articles,47,Retail trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,low,67
+4772,Retail sale of pharmaceutical and medical goods,47,Retail trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,medium,54
+4773,Other retail sale of new goods in specialized stores,47,Retail trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,low,72
+4781,Retail sale via stalls and markets of food beverages and tobacco,47,Retail trade except of motor vehicles and motorcycles,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,medium,58
+4921,Urban and suburban passenger land transport,49,Land transport and transport via pipelines,H,Transportation and storage,medium,18
+4922,Other passenger land transport,49,Land transport and transport via pipelines,H,Transportation and storage,medium,23
+4923,Freight transport by road,49,Land transport and transport via pipelines,H,Transportation and storage,medium,16
+5210,Warehousing and storage,52,Warehousing and support activities for transportation,H,Transportation and storage,medium,9
+5320,Courier activities,53,Postal and courier activities,H,Transportation and storage,low,13
+5510,Short term accommodation activities,55,Accommodation,I,Accommodation and food service activities,medium,22
+5590,Other accommodation,55,Accommodation,I,Accommodation and food service activities,medium,11
+5610,Restaurants and mobile food service activities,56,Food and beverage service activities,I,Accommodation and food service activities,high,145
+5621,Event catering,56,Food and beverage service activities,I,Accommodation and food service activities,high,19
+5630,Beverage serving activities,56,Food and beverage service activities,I,Accommodation and food service activities,high,48
+6110,Wired telecommunications activities,61,Telecommunications,J,Information and communication,low,6
+6201,Computer programming activities,62,"Computer programming, consultancy and related activities",J,Information and communication,low,11
+6209,Other information technology and computer service activities,62,"Computer programming, consultancy and related activities",J,Information and communication,low,26
+6419,Other monetary intermediation,64,Financial service activities except insurance and pension funding,K,Financial and insurance activities,low,14
+6492,Other credit granting (lending investor and pawnshop),64,Financial service activities except insurance and pension funding,K,Financial and insurance activities,low,37
+6619,Other activities auxiliary to financial service activities,66,Activities auxiliary to financial service activities,K,Financial and insurance activities,low,21
+6810,Real estate activities with own or leased property,68,Real estate activities,L,Real estate activities,low,33
+6820,Real estate activities on a fee or contract basis,68,Real estate activities,L,Real estate activities,low,12
+6910,Legal activities,69,Legal and accounting activities,M,"Professional, scientific and technical activities",low,17
+6920,"Accounting, bookkeeping and auditing activities",69,Legal and accounting activities,M,"Professional, scientific and technical activities",low,19
+7020,Management consultancy activities,70,Activities of head offices; management consultancy,M,"Professional, scientific and technical activities",low,10
+7110,Architectural and engineering activities and related consultancy,71,Architectural and engineering activities; technical testing and analysis,M,"Professional, scientific and technical activities",low,15
+7500,Veterinary activities,75,Veterinary activities,M,"Professional, scientific and technical activities",medium,8
+7710,Renting and leasing of motor vehicles,77,Rental and leasing activities,N,Administrative and support service activities,low,12
+7730,Renting and leasing of other machinery equipment and tangible goods,77,Rental and leasing activities,N,Administrative and support service activities,low,9
+7810,Activities of employment placement agencies,78,Employment activities,N,Administrative and support service activities,low,7
+7911,Travel agency activities,79,"Travel agency, tour operator and other reservation service activities",N,Administrative and support service activities,low,14
+8010,Private security activities,80,Security and investigation activities,N,Administrative and support service activities,medium,9
+8211,Combined office administrative service activities,82,"Office administrative, office support and other business support activities",N,Administrative and support service activities,low,16
+8510,Pre-primary and primary education,85,Education,P,Education,medium,12
+8530,Higher education,85,Education,P,Education,medium,5
+8550,Other education (review and tutorial centers),85,Education,P,Education,low,18
+8610,Hospital activities,86,Human health activities,Q,Human health and social work activities,high,6
+8620,Medical and dental practice activities,86,Human health activities,Q,Human health and social work activities,high,34
+8690,Other human health activities (clinical laboratory and diagnostic),86,Human health activities,Q,Human health and social work activities,high,21
+9200,Gambling and betting activities,92,Gambling and betting activities,R,"Arts, entertainment and recreation",high,27
+9311,Operation of sports facilities,93,Sports activities and amusement and recreation activities,R,"Arts, entertainment and recreation",medium,13
+9329,Other amusement and recreation activities,93,Sports activities and amusement and recreation activities,R,"Arts, entertainment and recreation",medium,24
+9529,Repair of other personal and household goods,95,Repair of computers and personal and household goods,S,Other service activities,low,31
+9601,Washing and dry-cleaning of textile and fur products,96,Other personal service activities,S,Other service activities,medium,36
+9602,Hairdressing and other beauty treatment,96,Other personal service activities,S,Other service activities,medium,74
+9609,Other personal service activities (massage and wellness),96,Other personal service activities,S,Other service activities,high,29

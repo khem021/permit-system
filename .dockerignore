@@ -1,0 +1,14 @@
+.git
+.gitignore
+.vscode
+.idea
+database/seeder/out
+database/seeder/__pycache__
+storage/uploads/*
+storage/cache/*
+storage/logs/*
+!storage/uploads/.gitkeep
+!storage/cache/.gitkeep
+!storage/logs/.gitkeep
+*.log
+*.sqlite
